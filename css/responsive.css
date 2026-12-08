@@ -1,0 +1,91 @@
+@media (max-width: 930px) {
+  .site-header { padding: 0 25px; }
+  .main-nav { gap: 18px; }
+  .hero { padding-right: 25px; padding-left: 25px; gap: 25px; }
+  .hero-wordmark { font-size: clamp(64px, 8vw, 78px); }
+  .hero-adventure { min-height: 390px; }
+  .mystery-box { transform: scale(.88); }
+  .mystery-box:hover { transform: scale(.88) translateY(-7px) rotate(-2deg); }
+  .home-highlights { padding-right: 25px; padding-left: 25px; }
+  .doors-grid { grid-template-columns: repeat(3,minmax(0,1fr)); gap: 22px 15px; }
+  .door-picture { height: 205px; }
+  .discovery-door:nth-child(4), .discovery-door:nth-child(5) { max-width: 220px; width: 100%; justify-self: center; }
+  .games-inner, .shelf-inner, .favorites-inner { padding-right: 25px; padding-left: 25px; }
+  .curiosity-inner, .rather-inner, .question-day-inner { padding-right: 25px; padding-left: 25px; }
+  .games-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
+  .game-hidden { grid-column: 1 / -1; }
+  .scene-stage { max-width: 380px; }
+  .site-footer { padding-right: 25px; padding-left: 25px; }
+}
+
+@media (max-width: 650px) {
+  .site-header { height: auto; min-height: 70px; padding: 12px 19px; flex-wrap: wrap; gap: 11px; }
+  .brand { font-size: 16px; }
+  .brand-mark { width: 27px; height: 27px; font-size: 19px; }
+  .header-cta { padding: 9px 11px; font-size: 9px; }
+  .main-nav { order: 3; width: 100%; justify-content: center; gap: clamp(13px, 5vw, 26px); padding-top: 5px; font-size: 10px; }
+  .hero { min-height: auto; padding: 39px 21px 28px; grid-template-columns: 1fr; gap: 25px; }
+  .hero-copy { padding: 0; }
+  .hero-wordmark { font-size: clamp(68px, 19vw, 91px); letter-spacing: -6px; }
+  .hero h1 { margin-top: 13px; font-size: clamp(27px, 7vw, 35px); }
+  .hero-description { max-width: 460px; font-size: 11px; }
+  .hero-adventure { min-height: 335px; margin: 0 3px; }
+  .mystery-box { transform: scale(.83); }
+  .mystery-box:hover { transform: scale(.83) translateY(-7px) rotate(-2deg); }
+  .label-top { top: 28px; }
+  .label-bottom { bottom: 23px; }
+  .surprise-result:not(:empty), .mystery-result:not(:empty) { padding: 19px 20px 4px; grid-template-columns: 1fr; }
+  .result-heading { grid-column: 1; }
+  .surprise-result .discovery-card, .mystery-result .discovery-card { grid-column: 1; }
+  .result-again { grid-column: 1; }
+  .home-highlights { padding: 17px 20px 49px; grid-template-columns: 1fr; gap: 11px; }
+  .daily-card, .challenge-card { padding: 18px; }
+  .doors-section { padding: 51px 0 55px; }
+  .doors-inner { padding: 0 20px; }
+  .section-heading { align-items: flex-start; flex-direction: column; gap: 9px; }
+  .section-heading h2 { font-size: 27px; }
+  .doors-grid { grid-template-columns: repeat(2,minmax(0,1fr)); gap: 21px 10px; }
+  .door-picture { height: 193px; padding: 7px 7px 0; }
+  .door-title { font-size: 8px; }
+  .door-subtitle { font-size: 7px; }
+  .discovery-door:nth-child(4) { max-width: none; }
+  .discovery-door:nth-child(5) { width: 72%; max-width: 200px; grid-column: 1 / -1; justify-self: center; }
+  .door-reveal-panel { margin-top: 25px; padding: 17px; }
+  .door-reveal-heading { align-items: flex-start; flex-direction: column; }
+  .door-reveal-heading h3 { font-size: 19px; }
+  .games-section, .shelf-section { padding: 51px 0 55px; }
+  .curiosity-section, .rather-section, .question-day-section { padding: 51px 0 55px; }
+  .games-inner, .shelf-inner, .favorites-inner { padding: 0 20px; }
+  .curiosity-inner, .rather-inner, .question-day-inner { padding: 0 20px; }
+  .games-grid { grid-template-columns: 1fr; gap: 12px; }
+  .game-card { min-height: 0; padding: 19px; }
+  .game-hidden { grid-column: auto; }
+  .scene-stage { max-width: none; }
+  .ask-layout { grid-template-columns: 1fr; }
+  .ask-panel, .ask-answer-card, .saved-ask-card { padding: 18px; }
+  .rather-card { padding: 19px; }
+  .rather-choices { grid-template-columns: 1fr; gap: 8px; }
+  .rather-or { justify-self: center; }
+  .rather-choice-button { min-height: 75px; font-size: 15px; }
+  .question-day-card { padding: 19px; grid-template-columns: 1fr; gap: 15px; }
+  .history-toggle, .answer-history { grid-column: 1; }
+  .shelf-section .section-heading { gap: 14px; }
+  .results-actions { justify-content: flex-start; gap: 13px; }
+  .discovery-grid { grid-template-columns: 1fr; gap: 12px; }
+  .discovery-card { padding: 18px; }
+  .favorites-section { padding: 49px 0 55px; }
+  .favorites-section .section-heading { margin-bottom: 18px; }
+  .site-footer { min-height: 111px; padding: 20px; flex-wrap: wrap; gap: 11px; }
+  .site-footer p { order: 3; width: 100%; }
+}
+
+@media (max-width: 365px) {
+  .main-nav { gap: 11px; font-size: 9px; }
+  .hero-actions { gap: 7px; }
+  .button { padding: 0 13px; font-size: 10px; }
+  .hero-adventure { min-height: 300px; }
+  .mystery-box { transform: scale(.74); }
+  .mystery-box:hover { transform: scale(.74) translateY(-7px) rotate(-2deg); }
+  .door-picture { height: 178px; }
+  .door-art { font-size: 49px; }
+}

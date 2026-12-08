@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#faf6ee">
+  <meta name="description" content="A playful discovery playground for surprising facts, tiny challenges and curious questions.">
+  <title>ODDLY — Find Something Unexpected</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Oddly home"><span class="brand-mark">o</span><span>ODDLY<span class="brand-period">.</span></span></a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a class="nav-link active" href="#home">Home</a>
+      <a class="nav-link" href="#playground">Discovery doors</a>
+      <a class="nav-link" href="#games">Mini-games</a>
+      <a class="nav-link" href="#ask-oddly">Ask Oddly</a>
+      <a class="nav-link" href="#favorites">Saved <span class="nav-count" id="favorite-count">0</span></a>
+    </nav>
+    <a class="header-cta" href="#playground">Pick a door <span aria-hidden="true">↘</span></a>
+  </header>
+
+  <main>
+    <section class="hero section-wrap" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-dot"></span> A playful place for the wonderfully curious</p>
+        <p class="hero-wordmark" aria-label="Oddly">ODDLY<span>.</span></p>
+        <h1>Find something<br>you didn't know<br>you needed<span class="hero-period">.</span></h1>
+        <p class="hero-description">Open a door, follow a strange thought, or see what's hiding inside the box. Your next favourite rabbit hole starts here.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#playground">Choose your adventure <span aria-hidden="true">↘</span></a>
+          <button class="button button-soft" id="surprise-button" type="button"><span aria-hidden="true">✦</span> Surprise me</button>
+        </div>
+        <div class="hero-note"><span class="note-doodle" aria-hidden="true">✳</span><span>Small detours. Unexpectedly good destinations.</span></div>
+      </div>
+
+      <div class="hero-adventure">
+        <span class="adventure-label label-top">YOUR CURIOSITY, DELIVERED</span>
+        <span class="adventure-star star-a" aria-hidden="true">✧</span>
+        <span class="adventure-star star-b" aria-hidden="true">✦</span>
+        <span class="adventure-star star-c" aria-hidden="true">✳</span>
+        <div class="adventure-orbit orbit-a"></div>
+        <div class="adventure-orbit orbit-b"></div>
+        <button class="mystery-box hero-mystery-box" id="mystery-box" type="button" aria-label="Open the mystery box">
+          <span class="box-lid"></span>
+          <span class="box-body"><i>?</i></span>
+          <span class="box-ribbon"></span>
+        </button>
+        <span class="adventure-label label-bottom">TAP TO OPEN A LITTLE MYSTERY</span>
+      </div>
+    </section>
+
+    <section class="surprise-result section-wrap" id="surprise-result" aria-live="polite"></section>
+    <section class="mystery-result section-wrap" id="mystery-result" aria-live="polite"></section>
+    <div class="mystery-again-wrap" id="mystery-again-wrap" hidden>
+      <button class="button button-outline" id="another-box-button" type="button">Open another box <span aria-hidden="true">↻</span></button>
+    </div>
+
+    <section class="section-wrap home-highlights" aria-label="Today's discoveries">
+      <article class="daily-card">
+        <div class="daily-topline"><span class="pill pill-yellow">✦ TODAY'S ODDITY</span><span class="daily-date" id="daily-date"></span></div>
+        <div id="daily-discovery"></div>
+      </article>
+      <article class="challenge-card">
+        <div class="challenge-head"><span class="challenge-icon" aria-hidden="true">⌁</span><span class="pill pill-lilac">TINY CHALLENGE</span></div>
+        <p class="eyebrow">Take a 30-second detour</p>
+        <h2 id="daily-challenge-title">Look a little closer.</h2>
+        <p id="daily-challenge-prompt" class="challenge-prompt"></p>
+        <button class="text-link reveal-button" id="daily-challenge-button" type="button" aria-expanded="false">Give me a hint <span aria-hidden="true">↗</span></button>
+        <p class="challenge-hint" id="daily-challenge-hint" hidden></p>
+      </article>
+    </section>
+
+    <section class="doors-section" id="playground">
+      <div class="section-wrap doors-inner">
+        <div class="section-heading">
+          <div><p class="eyebrow">Five doors. Five different kinds of curious.</p><h2>Which way are <span>you wondering?</span></h2></div>
+          <p class="section-intro">Pick one. It might open up more than you expect.</p>
+        </div>
+
+        <div class="doors-grid" id="category-grid">
+          <button class="discovery-door door-wait" type="button" data-category="wait" aria-label="Open WAIT, WHAT?! door">
+            <span class="door-picture"><span class="door-surface"><span class="door-plaque">01</span><span class="door-art">✦</span><span class="door-art-caption">really?</span><span class="door-handle"></span></span></span>
+            <span class="door-title">WAIT, WHAT?!</span><span class="door-subtitle">Strange facts, real science</span>
+          </button>
+          <button class="discovery-door door-try" type="button" data-category="try" aria-label="Open TRY THIS! door">
+            <span class="door-picture"><span class="door-surface"><span class="door-plaque">02</span><span class="door-art">✳</span><span class="door-art-caption">give it a go</span><span class="door-handle"></span></span></span>
+            <span class="door-title">TRY THIS!</span><span class="door-subtitle">Tiny experiments &amp; dares</span>
+          </button>
+          <button class="discovery-door door-see" type="button" data-category="see" aria-label="Open SEE IT DIFFERENTLY door">
+            <span class="door-picture"><span class="door-surface"><span class="door-plaque">03</span><span class="door-art">◉</span><span class="door-art-caption">look again</span><span class="door-handle"></span></span></span>
+            <span class="door-title">SEE IT DIFFERENTLY</span><span class="door-subtitle">Ordinary things, new eyes</span>
+          </button>
+          <button class="discovery-door door-think" type="button" data-category="think" aria-label="Open THINK ABOUT IT door">
+            <span class="door-picture"><span class="door-surface"><span class="door-plaque">04</span><span class="door-art">?</span><span class="door-art-caption">hmm...</span><span class="door-handle"></span></span></span>
+            <span class="door-title">THINK ABOUT IT</span><span class="door-subtitle">Puzzles &amp; brain tangles</span>
+          </button>
+          <button class="discovery-door door-unknown" id="mystery-shortcut" type="button" data-category="unknown" aria-label="Open THE UNKNOWN BOX door">
+            <span class="door-picture"><span class="door-surface"><span class="door-plaque">05</span><span class="door-art">✧</span><span class="door-art-caption">what's inside?</span><span class="door-handle"></span></span></span>
+            <span class="door-title">THE UNKNOWN BOX</span><span class="door-subtitle">No peeking. Just open it.</span>
+          </button>
+        </div>
+
+        <div class="door-reveal-panel" id="door-reveal" hidden>
+          <div class="door-reveal-heading"><div><p class="eyebrow" id="door-reveal-eyebrow">You found a door</p><h3 id="door-reveal-title">Here's your first surprise.</h3></div><button class="button button-outline door-next-button" id="door-next-button" type="button">Another from this door <span aria-hidden="true">↻</span></button></div>
+          <div id="door-pick"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="games-section" id="games">
+      <div class="section-wrap games-inner">
+        <div class="section-heading games-heading">
+          <div><p class="eyebrow">Three tiny games for your curious brain</p><h2>Come play a <span>little.</span></h2></div>
+          <p class="section-intro">No scores to chase. Just a few delightful “aha!” moments.</p>
+        </div>
+        <div class="games-grid">
+          <article class="game-card game-guess">
+            <div class="game-top"><span class="game-number">GAME 01</span><span class="game-illustration guess-illustration" aria-hidden="true">?!</span></div>
+            <p class="eyebrow">Quick fact, quick guess</p>
+            <h3>Guess what?</h3>
+            <p class="game-question" id="quiz-question"></p>
+            <div class="quiz-options" id="quiz-options"></div>
+            <p class="game-feedback" id="quiz-feedback" aria-live="polite"></p>
+            <button class="text-link game-next" id="quiz-next" type="button" hidden>Another question <span aria-hidden="true">↻</span></button>
+          </article>
+
+          <article class="game-card game-think">
+            <div class="game-top"><span class="game-number">GAME 02</span><span class="game-illustration think-illustration" aria-hidden="true">✎</span></div>
+            <p class="eyebrow">Your imagination, go!</p>
+            <h3>Think fast</h3>
+            <p class="game-question" id="think-fast-prompt"></p>
+            <form id="think-fast-form">
+              <label class="sr-only" for="think-fast-answer">Your idea</label>
+              <input id="think-fast-answer" type="text" maxlength="100" placeholder="Type your first idea..." autocomplete="off">
+              <button class="button button-game" type="submit">Send it <span aria-hidden="true">↗</span></button>
+            </form>
+            <p class="game-feedback" id="think-fast-feedback" aria-live="polite"></p>
+            <button class="text-link game-next" id="think-fast-next" type="button">New prompt <span aria-hidden="true">↻</span></button>
+          </article>
+
+          <article class="game-card game-hidden">
+            <div class="game-top"><span class="game-number">GAME 03</span><span class="game-illustration hidden-illustration" aria-hidden="true">⌂</span></div>
+            <p class="eyebrow">A tiny scene, a tiny secret</p>
+            <h3>Hidden object</h3>
+            <p class="game-question">A little moon is hiding in this reading nook. Can you spot it?</p>
+            <div class="scene-stage" id="hidden-scene" aria-label="Illustrated reading nook with a hidden moon">
+              <span class="scene-window"></span><span class="scene-window-shine"></span>
+              <span class="scene-picture"><i>☼</i></span>
+              <span class="scene-shelf"></span><span class="scene-book book-one"></span><span class="scene-book book-two"></span><span class="scene-book book-three"></span>
+              <span class="scene-plant-pot"></span><span class="scene-plant plant-left"></span><span class="scene-plant plant-right"></span>
+              <button class="scene-item scene-window-button" type="button" data-hidden-target="false" aria-label="Check the window">□</button>
+              <button class="scene-item scene-books-button" type="button" data-hidden-target="false" aria-label="Check the books">▤</button>
+              <button class="scene-item scene-plant-button" type="button" data-hidden-target="false" aria-label="Check the plant">♧</button>
+              <button class="scene-item scene-target" type="button" data-hidden-target="true" aria-label="Find the hidden moon">☾</button>
+              <span class="scene-floor"></span>
+            </div>
+            <p class="game-feedback" id="hidden-feedback" aria-live="polite">Tap something in the scene to look closer.</p>
+            <button class="text-link game-next" id="hidden-reset" type="button">Hide it again <span aria-hidden="true">↻</span></button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="curiosity-section" id="ask-oddly">
+      <div class="section-wrap curiosity-inner">
+        <div class="section-heading">
+          <div><p class="eyebrow">A little answer can open a big rabbit hole</p><h2>Ask <span>Oddly.</span></h2></div>
+          <p class="section-intro">Ask anything. Follow your curiosity.</p>
+        </div>
+        <div class="ask-layout">
+          <article class="ask-panel">
+            <p class="eyebrow">Curiosity, meet its answer</p>
+            <form id="ask-form">
+              <label for="ask-input">What are you wondering about?</label>
+              <input id="ask-input" type="text" maxlength="160" placeholder="Why does the sky look blue?" autocomplete="off" required>
+              <button class="button button-primary" type="submit">Ask Oddly <span aria-hidden="true">↗</span></button>
+            </form>
+            <div class="ask-suggestions">
+              <p>Need a starting point?</p>
+              <div id="ask-suggestion-list" class="ask-suggestion-list"></div>
+            </div>
+            <button class="text-link ask-random-button" id="ask-random-button" type="button">Surprise me with a question <span aria-hidden="true">↻</span></button>
+          </article>
+
+          <div class="ask-side">
+            <article class="ask-answer-card" id="ask-answer-card" aria-live="polite">
+              <p class="eyebrow">A small curiosity desk</p>
+              <h3>There are no silly questions.</h3>
+              <p>Ask about something from the collection, or pick a suggestion to get started. Oddly uses a small set of written answers—not AI—and will tell you when it doesn't recognize a question.</p>
+            </article>
+            <article class="saved-ask-card">
+              <div class="saved-ask-heading"><h3>Your saved questions</h3><span class="pill pill-lilac">KEEP THE GOOD ONES</span></div>
+              <div id="saved-ask-list" class="saved-ask-list"></div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="rather-section" id="would-you-rather">
+      <div class="section-wrap rather-inner">
+        <div class="section-heading">
+          <div><p class="eyebrow">Two odd choices. No wrong answer.</p><h2>Would you <span>rather?</span></h2></div>
+          <p class="section-intro">Pick your favourite impossible little dilemma.</p>
+        </div>
+        <article class="rather-card" id="rather-card">
+          <p class="eyebrow">WOULD YOU RATHER...</p>
+          <div class="rather-choices">
+            <button class="rather-choice-button" type="button" data-choice="a"><span class="rather-letter">A</span><span id="rather-choice-a"></span></button>
+            <span class="rather-or">OR</span>
+            <button class="rather-choice-button" type="button" data-choice="b"><span class="rather-letter">B</span><span id="rather-choice-b"></span></button>
+          </div>
+          <p class="rather-feedback" id="rather-feedback" aria-live="polite"></p>
+          <button class="button button-outline" id="rather-next-button" type="button">Next question <span aria-hidden="true">↻</span></button>
+        </article>
+      </div>
+    </section>
+
+    <section class="question-day-section" id="question-of-day">
+      <div class="section-wrap question-day-inner">
+        <div class="section-heading">
+          <div><p class="eyebrow">One question to carry with you</p><h2>Question of the <span>day.</span></h2></div>
+          <p class="section-intro">Your answer is saved only in this browser.</p>
+        </div>
+        <article class="question-day-card">
+          <div class="question-day-prompt">
+            <span class="pill pill-yellow" id="question-day-date"></span>
+            <h3 id="question-day-text"></h3>
+          </div>
+          <form id="question-day-form">
+            <label for="question-day-answer">Your answer</label>
+            <textarea id="question-day-answer" maxlength="500" rows="3" placeholder="A thought, a sentence, or a tiny story..." required></textarea>
+            <button class="button button-primary" type="submit">Save my answer <span aria-hidden="true">♡</span></button>
+          </form>
+          <p class="question-day-feedback" id="question-day-feedback" aria-live="polite"></p>
+          <button class="text-link history-toggle" id="answer-history-toggle" type="button" aria-expanded="false" aria-controls="answer-history">Show previous answers <span aria-hidden="true">⌄</span></button>
+          <div class="answer-history" id="answer-history" hidden></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="shelf-section" id="discoveries">
+      <div class="section-wrap shelf-inner">
+        <div class="section-heading">
+          <div><p class="eyebrow">For when one rabbit hole isn't enough</p><h2>The curiosity <span>shelf.</span></h2></div>
+          <div class="results-actions">
+            <button class="text-link" id="show-all-button" type="button">Show all <span aria-hidden="true">↗</span></button>
+            <button class="button button-shuffle" id="shuffle-button" type="button"><span aria-hidden="true">⤨</span> Shuffle</button>
+          </div>
+        </div>
+        <div class="shelf-note"><span class="shelf-note-star">✦</span><p id="results-count"></p><span class="shelf-note-star">✦</span></div>
+        <div class="discovery-grid" id="discoveries-grid" aria-live="polite"></div>
+        <div class="load-more-wrap"><button class="button button-outline" id="load-more-button" type="button" hidden>More oddities <span aria-hidden="true">↓</span></button></div>
+      </div>
+    </section>
+
+    <section class="favorites-section" id="favorites">
+      <div class="section-wrap favorites-inner">
+        <div class="section-heading">
+          <div><p class="eyebrow">Keep your favourite rabbit holes</p><h2>Your saved <span>oddities.</span></h2></div>
+          <p class="section-intro">Tap a little heart on any discovery to keep it close.</p>
+        </div>
+        <div class="discovery-grid" id="favorites-grid" aria-live="polite"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand footer-brand" href="#home"><span class="brand-mark">o</span><span>ODDLY<span class="brand-period">.</span></span></a>
+    <p>Stay curious. Open the odd door.</p>
+    <a class="back-to-top" href="#home">Back to the beginning ↑</a>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/favorites.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
