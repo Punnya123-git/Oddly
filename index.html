@@ -4,8 +4,8 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#faf6ee">
-  <meta name="description" content="A playful discovery playground for surprising facts, tiny challenges and curious questions.">
-  <title>ODDLY — Find Something Unexpected</title>
+  <meta name="description" content="A playful, relaxing place for small breaks, simple games and creative pauses.">
+  <title>ODDLY — A Little Break</title>
   <link rel="stylesheet" href="css/style.css">
   <link rel="stylesheet" href="css/responsive.css">
 </head>
@@ -14,153 +14,273 @@
     <a class="brand" href="#home" aria-label="Oddly home"><span class="brand-mark">o</span><span>ODDLY<span class="brand-period">.</span></span></a>
     <nav class="main-nav" aria-label="Main navigation">
       <a class="nav-link active" href="#home">Home</a>
-      <a class="nav-link" href="#playground">Discovery doors</a>
-      <a class="nav-link" href="#games">Mini-games</a>
-      <a class="nav-link" href="#ask-oddly">Ask Oddly</a>
+      <a class="nav-link" href="#play">Just Play</a>
+      <a class="nav-link" href="#mind-play">Mind Play</a>
+      <a class="nav-link" href="#unwind">Unwind</a>
+      <a class="nav-link" href="#create">Get Creative</a>
+      <a class="nav-link" href="#explore">Explore</a>
       <a class="nav-link" href="#favorites">Saved <span class="nav-count" id="favorite-count">0</span></a>
     </nav>
-    <a class="header-cta" href="#playground">Pick a door <span aria-hidden="true">↘</span></a>
+    <a class="header-cta" href="#choose">Take a break <span aria-hidden="true">↘</span></a>
   </header>
 
   <main>
     <section class="hero section-wrap" id="home">
       <div class="hero-copy">
-        <p class="eyebrow"><span class="eyebrow-dot"></span> A playful place for the wonderfully curious</p>
+        <p class="eyebrow"><span class="eyebrow-dot"></span> A small pause, just for you</p>
         <p class="hero-wordmark" aria-label="Oddly">ODDLY<span>.</span></p>
-        <h1>Find something<br>you didn't know<br>you needed<span class="hero-period">.</span></h1>
-        <p class="hero-description">Open a door, follow a strange thought, or see what's hiding inside the box. Your next favourite rabbit hole starts here.</p>
+        <h1>Take a little break<br>from the rest of it<span class="hero-period">.</span></h1>
+        <p class="hero-description">A tiny game, a quiet breath, a place to doodle—or simply something interesting to explore. Start wherever you are.</p>
         <div class="hero-actions">
-          <a class="button button-primary" href="#playground">Choose your adventure <span aria-hidden="true">↘</span></a>
-          <button class="button button-soft" id="surprise-button" type="button"><span aria-hidden="true">✦</span> Surprise me</button>
+          <a class="button button-primary" href="#choose">Choose your kind of break <span aria-hidden="true">↘</span></a>
+          <button class="button button-soft" id="surprise-button" type="button">Surprise me <span aria-hidden="true">↗</span></button>
         </div>
-        <div class="hero-note"><span class="note-doodle" aria-hidden="true">✳</span><span>Small detours. Unexpectedly good destinations.</span></div>
+        <div class="hero-note"><span class="note-doodle" aria-hidden="true">✳</span><span>No goals. No rush. Just a moment for yourself.</span></div>
       </div>
 
       <div class="hero-adventure">
-        <span class="adventure-label label-top">YOUR CURIOSITY, DELIVERED</span>
-        <span class="adventure-star star-a" aria-hidden="true">✧</span>
-        <span class="adventure-star star-b" aria-hidden="true">✦</span>
-        <span class="adventure-star star-c" aria-hidden="true">✳</span>
-        <div class="adventure-orbit orbit-a"></div>
-        <div class="adventure-orbit orbit-b"></div>
-        <button class="mystery-box hero-mystery-box" id="mystery-box" type="button" aria-label="Open the mystery box">
-          <span class="box-lid"></span>
-          <span class="box-body"><i>?</i></span>
-          <span class="box-ribbon"></span>
-        </button>
-        <span class="adventure-label label-bottom">TAP TO OPEN A LITTLE MYSTERY</span>
+        <span class="adventure-label label-top">A MOMENT TO RESET</span>
+        <span class="calm-orbit calm-orbit-one"></span>
+        <span class="calm-orbit calm-orbit-two"></span>
+        <span class="calm-orb" aria-hidden="true"></span>
+        <span class="adventure-label label-bottom">STAY FOR A LITTLE WHILE</span>
       </div>
     </section>
 
     <section class="surprise-result section-wrap" id="surprise-result" aria-live="polite"></section>
-    <section class="mystery-result section-wrap" id="mystery-result" aria-live="polite"></section>
-    <div class="mystery-again-wrap" id="mystery-again-wrap" hidden>
-      <button class="button button-outline" id="another-box-button" type="button">Open another box <span aria-hidden="true">↻</span></button>
-    </div>
 
-    <section class="section-wrap home-highlights" aria-label="Today's discoveries">
-      <article class="daily-card">
-        <div class="daily-topline"><span class="pill pill-yellow">✦ TODAY'S ODDITY</span><span class="daily-date" id="daily-date"></span></div>
-        <div id="daily-discovery"></div>
-      </article>
-      <article class="challenge-card">
-        <div class="challenge-head"><span class="challenge-icon" aria-hidden="true">⌁</span><span class="pill pill-lilac">TINY CHALLENGE</span></div>
-        <p class="eyebrow">Take a 30-second detour</p>
-        <h2 id="daily-challenge-title">Look a little closer.</h2>
-        <p id="daily-challenge-prompt" class="challenge-prompt"></p>
-        <button class="text-link reveal-button" id="daily-challenge-button" type="button" aria-expanded="false">Give me a hint <span aria-hidden="true">↗</span></button>
-        <p class="challenge-hint" id="daily-challenge-hint" hidden></p>
-      </article>
-    </section>
-
-    <section class="doors-section" id="playground">
-      <div class="section-wrap doors-inner">
+    <section class="choice-section" id="choose">
+      <div class="section-wrap choice-inner">
         <div class="section-heading">
-          <div><p class="eyebrow">Five doors. Five different kinds of curious.</p><h2>Which way are <span>you wondering?</span></h2></div>
-          <p class="section-intro">Pick one. It might open up more than you expect.</p>
+          <div><p class="eyebrow">Four ways to take a breather</p><h2>What would feel good <span>right now?</span></h2></div>
+          <p class="section-intro">Pick one. You can always change your mind.</p>
         </div>
-
-        <div class="doors-grid" id="category-grid">
-          <button class="discovery-door door-wait" type="button" data-category="wait" aria-label="Open WAIT, WHAT?! door">
-            <span class="door-picture"><span class="door-surface"><span class="door-plaque">01</span><span class="door-art">✦</span><span class="door-art-caption">really?</span><span class="door-handle"></span></span></span>
-            <span class="door-title">WAIT, WHAT?!</span><span class="door-subtitle">Strange facts, real science</span>
-          </button>
-          <button class="discovery-door door-try" type="button" data-category="try" aria-label="Open TRY THIS! door">
-            <span class="door-picture"><span class="door-surface"><span class="door-plaque">02</span><span class="door-art">✳</span><span class="door-art-caption">give it a go</span><span class="door-handle"></span></span></span>
-            <span class="door-title">TRY THIS!</span><span class="door-subtitle">Tiny experiments &amp; dares</span>
-          </button>
-          <button class="discovery-door door-see" type="button" data-category="see" aria-label="Open SEE IT DIFFERENTLY door">
-            <span class="door-picture"><span class="door-surface"><span class="door-plaque">03</span><span class="door-art">◉</span><span class="door-art-caption">look again</span><span class="door-handle"></span></span></span>
-            <span class="door-title">SEE IT DIFFERENTLY</span><span class="door-subtitle">Ordinary things, new eyes</span>
-          </button>
-          <button class="discovery-door door-think" type="button" data-category="think" aria-label="Open THINK ABOUT IT door">
-            <span class="door-picture"><span class="door-surface"><span class="door-plaque">04</span><span class="door-art">?</span><span class="door-art-caption">hmm...</span><span class="door-handle"></span></span></span>
-            <span class="door-title">THINK ABOUT IT</span><span class="door-subtitle">Puzzles &amp; brain tangles</span>
-          </button>
-          <button class="discovery-door door-unknown" id="mystery-shortcut" type="button" data-category="unknown" aria-label="Open THE UNKNOWN BOX door">
-            <span class="door-picture"><span class="door-surface"><span class="door-plaque">05</span><span class="door-art">✧</span><span class="door-art-caption">what's inside?</span><span class="door-handle"></span></span></span>
-            <span class="door-title">THE UNKNOWN BOX</span><span class="door-subtitle">No peeking. Just open it.</span>
-          </button>
-        </div>
-
-        <div class="door-reveal-panel" id="door-reveal" hidden>
-          <div class="door-reveal-heading"><div><p class="eyebrow" id="door-reveal-eyebrow">You found a door</p><h3 id="door-reveal-title">Here's your first surprise.</h3></div><button class="button button-outline door-next-button" id="door-next-button" type="button">Another from this door <span aria-hidden="true">↻</span></button></div>
-          <div id="door-pick"></div>
+        <div class="break-choices">
+          <a class="break-choice choice-play" href="#play"><span class="choice-number">01</span><span class="choice-mark" aria-hidden="true">↗</span><h3>Just Play</h3><p>Easy games for a quick change of pace.</p></a>
+          <a class="break-choice choice-unwind" href="#unwind"><span class="choice-number">02</span><span class="choice-mark" aria-hidden="true">○</span><h3>Unwind</h3><p>Pop a few bubbles or follow a gentle breath.</p></a>
+          <a class="break-choice choice-create" href="#create"><span class="choice-number">03</span><span class="choice-mark" aria-hidden="true">⌁</span><h3>Get Creative</h3><p>Make a few lines. Nothing has to be perfect.</p></a>
+          <a class="break-choice choice-explore" href="#explore"><span class="choice-number">04</span><span class="choice-mark" aria-hidden="true">⌕</span><h3>Explore</h3><p>Follow a question or find a new perspective.</p></a>
         </div>
       </div>
     </section>
 
-    <section class="games-section" id="games">
-      <div class="section-wrap games-inner">
-        <div class="section-heading games-heading">
-          <div><p class="eyebrow">Three tiny games for your curious brain</p><h2>Come play a <span>little.</span></h2></div>
-          <p class="section-intro">No scores to chase. Just a few delightful “aha!” moments.</p>
+    <section class="category-section" id="explore">
+      <div class="section-wrap category-inner">
+        <div class="section-heading">
+          <div><p class="eyebrow">Keep it light</p><h2>Follow a small <span>curiosity.</span></h2></div>
+          <p class="section-intro">A little discovery, if that sounds good right now.</p>
         </div>
-        <div class="games-grid">
-          <article class="game-card game-guess">
-            <div class="game-top"><span class="game-number">GAME 01</span><span class="game-illustration guess-illustration" aria-hidden="true">?!</span></div>
-            <p class="eyebrow">Quick fact, quick guess</p>
-            <h3>Guess what?</h3>
-            <p class="game-question" id="quiz-question"></p>
-            <div class="quiz-options" id="quiz-options"></div>
-            <p class="game-feedback" id="quiz-feedback" aria-live="polite"></p>
-            <button class="text-link game-next" id="quiz-next" type="button" hidden>Another question <span aria-hidden="true">↻</span></button>
-          </article>
 
-          <article class="game-card game-think">
-            <div class="game-top"><span class="game-number">GAME 02</span><span class="game-illustration think-illustration" aria-hidden="true">✎</span></div>
-            <p class="eyebrow">Your imagination, go!</p>
-            <h3>Think fast</h3>
-            <p class="game-question" id="think-fast-prompt"></p>
-            <form id="think-fast-form">
-              <label class="sr-only" for="think-fast-answer">Your idea</label>
-              <input id="think-fast-answer" type="text" maxlength="100" placeholder="Type your first idea..." autocomplete="off">
-              <button class="button button-game" type="submit">Send it <span aria-hidden="true">↗</span></button>
-            </form>
-            <p class="game-feedback" id="think-fast-feedback" aria-live="polite"></p>
-            <button class="text-link game-next" id="think-fast-next" type="button">New prompt <span aria-hidden="true">↻</span></button>
-          </article>
+        <div class="category-grid" id="category-grid">
+          <button class="category-choice category-wait" type="button" data-category="wait" aria-label="Explore WAIT, WHAT?! discoveries">
+            <span class="category-card-mark" aria-hidden="true">✦</span><span class="category-title">WAIT, WHAT?!</span><span class="category-subtitle">Unusual facts and real science</span>
+          </button>
+          <button class="category-choice category-try" type="button" data-category="try" aria-label="Explore TRY THIS! discoveries">
+            <span class="category-card-mark" aria-hidden="true">✳</span><span class="category-title">TRY THIS!</span><span class="category-subtitle">Tiny experiments &amp; dares</span>
+          </button>
+          <button class="category-choice category-see" type="button" data-category="see" aria-label="Explore SEE IT DIFFERENTLY discoveries">
+            <span class="category-card-mark" aria-hidden="true">◉</span><span class="category-title">SEE IT DIFFERENTLY</span><span class="category-subtitle">Ordinary things, new eyes</span>
+          </button>
+          <button class="category-choice category-think" type="button" data-category="think" aria-label="Explore THINK ABOUT IT discoveries">
+            <span class="category-card-mark" aria-hidden="true">?</span><span class="category-title">THINK ABOUT IT</span><span class="category-subtitle">Puzzles &amp; brain tangles</span>
+          </button>
+        </div>
 
-          <article class="game-card game-hidden">
-            <div class="game-top"><span class="game-number">GAME 03</span><span class="game-illustration hidden-illustration" aria-hidden="true">⌂</span></div>
-            <p class="eyebrow">A tiny scene, a tiny secret</p>
-            <h3>Hidden object</h3>
-            <p class="game-question">A little moon is hiding in this reading nook. Can you spot it?</p>
-            <div class="scene-stage" id="hidden-scene" aria-label="Illustrated reading nook with a hidden moon">
-              <span class="scene-window"></span><span class="scene-window-shine"></span>
-              <span class="scene-picture"><i>☼</i></span>
-              <span class="scene-shelf"></span><span class="scene-book book-one"></span><span class="scene-book book-two"></span><span class="scene-book book-three"></span>
-              <span class="scene-plant-pot"></span><span class="scene-plant plant-left"></span><span class="scene-plant plant-right"></span>
-              <button class="scene-item scene-window-button" type="button" data-hidden-target="false" aria-label="Check the window">□</button>
-              <button class="scene-item scene-books-button" type="button" data-hidden-target="false" aria-label="Check the books">▤</button>
-              <button class="scene-item scene-plant-button" type="button" data-hidden-target="false" aria-label="Check the plant">♧</button>
-              <button class="scene-item scene-target" type="button" data-hidden-target="true" aria-label="Find the hidden moon">☾</button>
-              <span class="scene-floor"></span>
+        <div class="category-reveal-panel" id="category-reveal" hidden>
+          <div class="category-reveal-heading"><div><p class="eyebrow" id="category-reveal-eyebrow">A little discovery</p><h3 id="category-reveal-title">Here's your first surprise.</h3></div><button class="button button-outline category-next-button" id="category-next-button" type="button">Another in this category <span aria-hidden="true">↻</span></button></div>
+          <div id="category-pick"></div>
+        </div>
+        <nav class="explore-shortcuts" aria-label="More ways to explore">
+          <a href="#ask-oddly">Ask Oddly <span aria-hidden="true">↗</span></a>
+          <a href="#would-you-rather">Would You Rather? <span aria-hidden="true">↗</span></a>
+          <a href="#question-of-day">Question of the Day <span aria-hidden="true">↗</span></a>
+          <a href="#discoveries">Curiosity shelf <span aria-hidden="true">↗</span></a>
+          <a href="#favorites">Saved discoveries <span aria-hidden="true">↗</span></a>
+        </nav>
+      </div>
+    </section>
+
+    <section class="daily-feature-section">
+      <div class="section-wrap daily-feature-inner">
+        <div class="section-heading">
+          <div><p class="eyebrow">A small highlight for today</p><h2>One little <span>oddity.</span></h2></div>
+          <p class="section-intro">A tiny curiosity to carry with you.</p>
+        </div>
+        <div class="daily-features-grid">
+          <article class="daily-card">
+            <div class="daily-topline"><span class="pill pill-yellow">TODAY'S ODDITY</span><span class="daily-date" id="daily-date"></span></div>
+            <div id="daily-discovery"></div>
+          </article>
+          <article class="daily-challenge-card">
+            <div class="daily-challenge-topline"><span class="eyebrow">A small pause for your attention</span><span class="daily-challenge-mark" aria-hidden="true">⌁</span></div>
+            <p class="pill pill-lilac">A GENTLE DAILY PROMPT</p>
+            <h3 id="daily-challenge-title"></h3>
+            <p class="daily-challenge-prompt" id="daily-challenge-prompt"></p>
+            <button class="text-link" id="daily-challenge-button" type="button" aria-expanded="false">Give me a hint <span aria-hidden="true">↗</span></button>
+            <p class="daily-challenge-hint" id="daily-challenge-hint" hidden></p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="play-section" id="play">
+      <div class="section-wrap play-inner">
+        <div class="section-heading">
+          <div><p class="eyebrow">No scores to chase</p><h2>Just <span>Play.</span></h2></div>
+          <p class="section-intro">Choose a simple game and stay as long—or as briefly—as you like.</p>
+        </div>
+        <div class="play-games-grid">
+          <article class="play-game-card play-tictactoe">
+            <div class="play-game-heading"><span class="game-number">GAME 01</span><span class="game-illustration ttt-illustration" aria-hidden="true">×○</span></div>
+            <h3>Tic Tac Toe</h3>
+            <p class="play-game-note">Choose your mark, then try to beat the computer.</p>
+            <div class="mark-picker" role="group" aria-label="Choose your mark">
+              <button class="mark-choice selected" type="button" data-mark="X" aria-pressed="true">Play as X</button>
+              <button class="mark-choice" type="button" data-mark="O" aria-pressed="false">Play as O</button>
             </div>
-            <p class="game-feedback" id="hidden-feedback" aria-live="polite">Tap something in the scene to look closer.</p>
-            <button class="text-link game-next" id="hidden-reset" type="button">Hide it again <span aria-hidden="true">↻</span></button>
+            <p class="play-game-status" id="ttt-status" aria-live="polite">Your turn — choose a square.</p>
+            <div class="ttt-board" id="ttt-board" role="group" aria-label="Tic Tac Toe board">
+              <button class="ttt-cell" type="button" data-cell="0" aria-label="Square 1"></button>
+              <button class="ttt-cell" type="button" data-cell="1" aria-label="Square 2"></button>
+              <button class="ttt-cell" type="button" data-cell="2" aria-label="Square 3"></button>
+              <button class="ttt-cell" type="button" data-cell="3" aria-label="Square 4"></button>
+              <button class="ttt-cell" type="button" data-cell="4" aria-label="Square 5"></button>
+              <button class="ttt-cell" type="button" data-cell="5" aria-label="Square 6"></button>
+              <button class="ttt-cell" type="button" data-cell="6" aria-label="Square 7"></button>
+              <button class="ttt-cell" type="button" data-cell="7" aria-label="Square 8"></button>
+              <button class="ttt-cell" type="button" data-cell="8" aria-label="Square 9"></button>
+            </div>
+            <button class="button button-outline play-reset" id="ttt-restart" type="button">Restart game <span aria-hidden="true">↻</span></button>
+          </article>
+
+          <article class="play-game-card play-rps">
+            <div class="play-game-heading"><span class="game-number">GAME 02</span><span class="game-illustration rps-illustration" aria-hidden="true">✊</span></div>
+            <h3>Rock Paper Scissors</h3>
+            <p class="play-game-note">Pick one. The computer will make its move too.</p>
+            <div class="rps-scoreboard" aria-label="Score">
+              <span>You <strong id="rps-user-score">0</strong></span>
+              <span class="rps-score-divider">—</span>
+              <span>Computer <strong id="rps-computer-score">0</strong></span>
+            </div>
+            <div class="rps-choices" role="group" aria-label="Choose rock, paper or scissors">
+              <button class="rps-choice" type="button" data-rps="rock"><span aria-hidden="true">✊</span><span>Rock</span></button>
+              <button class="rps-choice" type="button" data-rps="paper"><span aria-hidden="true">✋</span><span>Paper</span></button>
+              <button class="rps-choice" type="button" data-rps="scissors"><span aria-hidden="true">✌</span><span>Scissors</span></button>
+            </div>
+            <p class="play-game-status rps-status" id="rps-status" aria-live="polite">Make your first move!</p>
+            <p class="rps-round" id="rps-round" aria-live="polite">You: — &nbsp; Computer: —</p>
+            <button class="button button-outline play-reset" id="rps-reset" type="button">Reset score <span aria-hidden="true">↻</span></button>
+          </article>
+
+          <article class="play-game-card play-memory">
+            <div class="play-game-heading"><span class="game-number">GAME 03</span><span class="game-illustration memory-illustration" aria-hidden="true">✿</span></div>
+            <h3>Memory Match</h3>
+            <p class="play-game-note">Find all six pairs. Flip two cards to make a match.</p>
+            <div class="memory-stats"><span>Moves <strong id="memory-moves">0</strong></span><span>Pairs <strong id="memory-pairs">0 / 6</strong></span></div>
+            <div class="memory-board" id="memory-board" role="group" aria-label="Memory match cards"></div>
+            <p class="play-game-status memory-status" id="memory-status" aria-live="polite">Find the matching pairs!</p>
+            <button class="button button-outline play-reset" id="memory-restart" type="button">Restart game <span aria-hidden="true">↻</span></button>
           </article>
         </div>
+      </div>
+    </section>
+
+    <section class="mind-play-section" id="mind-play">
+      <div class="section-wrap mind-play-inner">
+        <div class="section-heading">
+          <div><p class="eyebrow">A little focus, a little strategy</p><h2>Mind <span>Play.</span></h2></div>
+          <p class="section-intro">Two familiar puzzles. Play at your own pace.</p>
+        </div>
+        <div class="mind-games-grid">
+          <article class="mind-game-card sudoku-card">
+            <div class="mind-game-heading">
+              <div><p class="eyebrow">Numbers, patterns, patience</p><h3>Sudoku</h3></div>
+              <span class="mind-game-mark" aria-hidden="true">9×9</span>
+            </div>
+            <p class="mind-game-note">Fill each row, column, and 3×3 box with 1–9. The original clues stay fixed.</p>
+            <div class="sudoku-board" id="sudoku-board" role="group" aria-label="Sudoku puzzle"></div>
+            <p class="mind-game-status" id="sudoku-status" aria-live="polite">Ready when you are. Add a number or ask for a hint.</p>
+            <div class="sudoku-actions">
+              <button class="button button-primary" id="sudoku-check" type="button">Check</button>
+              <button class="button button-outline" id="sudoku-hint" type="button">Hint</button>
+              <button class="button button-outline" id="sudoku-clear" type="button">Clear</button>
+              <button class="button button-outline" id="sudoku-solve" type="button">Solve</button>
+              <button class="text-link" id="sudoku-restart" type="button">Restart</button>
+            </div>
+          </article>
+
+          <article class="mind-game-card game2048-card">
+            <div class="mind-game-heading">
+              <div><p class="eyebrow">Slide matching tiles together</p><h3>2048</h3></div>
+              <span class="mind-game-mark" aria-hidden="true">2ⁿ</span>
+            </div>
+            <p class="mind-game-note">Use arrow keys or swipe the board. Matching numbers combine into one.</p>
+            <div class="game2048-scores">
+              <div><span>Score</span><strong id="game2048-score">0</strong></div>
+              <div><span>Best</span><strong id="game2048-best">0</strong></div>
+            </div>
+            <div class="game2048-board" id="game2048-board" role="grid" aria-label="2048 game board" tabindex="0"></div>
+            <p class="mind-game-status" id="game2048-status" aria-live="polite">Use an arrow key or swipe to begin.</p>
+            <button class="button button-outline" id="game2048-restart" type="button">Restart game <span aria-hidden="true">↻</span></button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="unwind-section" id="unwind">
+      <div class="section-wrap unwind-inner">
+        <div class="section-heading">
+          <div><p class="eyebrow">A little room to slow down</p><h2>Unwind at <span>your pace.</span></h2></div>
+          <p class="section-intro">No timer, score or finish line. Just a quiet little pause.</p>
+        </div>
+        <div class="unwind-grid">
+          <article class="calm-card bubble-card">
+            <div class="calm-card-heading"><div><p class="eyebrow">A small, satisfying distraction</p><h3>Bubble Pop</h3></div><span class="calm-icon" aria-hidden="true">○</span></div>
+            <p class="calm-card-note">Tap or click a bubble. More will drift along.</p>
+            <div class="bubble-field" id="bubble-field" role="group" aria-label="Floating bubbles to pop"></div>
+          </article>
+          <article class="calm-card breathe-card">
+            <div class="calm-card-heading"><div><p class="eyebrow">Follow the circle</p><h3>Breathe with me</h3></div><span class="calm-icon" aria-hidden="true">◌</span></div>
+            <p class="calm-card-note">A simple breathing pause. Follow along only if it feels comfortable.</p>
+            <div class="breathing-area">
+              <div class="breathing-circle" id="breathing-circle" aria-hidden="true"></div>
+              <p class="breathing-guidance" id="breathing-guidance" aria-live="polite">Ready when you are.</p>
+            </div>
+            <label class="breath-length-label" for="breath-length">Session length</label>
+            <select id="breath-length">
+              <option value="0">No time limit</option>
+              <option value="60">1 minute</option>
+              <option value="120">2 minutes</option>
+              <option value="300">5 minutes</option>
+            </select>
+            <div class="breath-controls">
+              <button class="button button-primary" id="breath-start" type="button">Start</button>
+              <button class="button button-outline" id="breath-pause" type="button" disabled>Pause</button>
+              <button class="text-link" id="breath-stop" type="button" disabled>Stop</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="create-section" id="create">
+      <div class="section-wrap create-inner">
+        <div class="section-heading">
+          <div><p class="eyebrow">Make marks, not masterpieces</p><h2>Get a little <span>creative.</span></h2></div>
+          <p class="section-intro">Doodle whatever comes to mind. It doesn't need to be anything.</p>
+        </div>
+        <article class="doodle-card">
+          <div class="doodle-tools">
+            <div class="doodle-colors" role="group" aria-label="Choose a drawing colour">
+              <button class="doodle-color selected" type="button" data-color="#7658b9" aria-label="Purple" aria-pressed="true"></button>
+              <button class="doodle-color" type="button" data-color="#c47e91" aria-label="Rose" aria-pressed="false"></button>
+              <button class="doodle-color" type="button" data-color="#d28d62" aria-label="Peach" aria-pressed="false"></button>
+              <button class="doodle-color" type="button" data-color="#586f68" aria-label="Sage" aria-pressed="false"></button>
+            </div>
+            <button class="button button-outline" id="doodle-clear" type="button">Clear drawing <span aria-hidden="true">↻</span></button>
+          </div>
+          <canvas id="doodle-canvas" aria-label="Doodle drawing area">Your browser does not support the drawing canvas.</canvas>
+        </article>
       </div>
     </section>
 

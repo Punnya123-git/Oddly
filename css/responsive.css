@@ -1,20 +1,18 @@
 @media (max-width: 930px) {
   .site-header { padding: 0 25px; }
-  .main-nav { gap: 18px; }
+  .main-nav { gap: 13px; font-size: 10px; }
   .hero { padding-right: 25px; padding-left: 25px; gap: 25px; }
   .hero-wordmark { font-size: clamp(64px, 8vw, 78px); }
   .hero-adventure { min-height: 390px; }
-  .mystery-box { transform: scale(.88); }
-  .mystery-box:hover { transform: scale(.88) translateY(-7px) rotate(-2deg); }
-  .home-highlights { padding-right: 25px; padding-left: 25px; }
-  .doors-grid { grid-template-columns: repeat(3,minmax(0,1fr)); gap: 22px 15px; }
-  .door-picture { height: 205px; }
-  .discovery-door:nth-child(4), .discovery-door:nth-child(5) { max-width: 220px; width: 100%; justify-self: center; }
-  .games-inner, .shelf-inner, .favorites-inner { padding-right: 25px; padding-left: 25px; }
+  .break-choices { grid-template-columns: repeat(2,minmax(0,1fr)); }
+  .choice-inner, .daily-feature-inner, .unwind-inner, .create-inner { padding-right: 25px; padding-left: 25px; }
+  .category-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
+  .category-inner, .shelf-inner, .favorites-inner { padding-right: 25px; padding-left: 25px; }
+  .play-inner { padding-right: 25px; padding-left: 25px; }
+  .mind-play-inner { padding-right: 25px; padding-left: 25px; }
   .curiosity-inner, .rather-inner, .question-day-inner { padding-right: 25px; padding-left: 25px; }
-  .games-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
-  .game-hidden { grid-column: 1 / -1; }
-  .scene-stage { max-width: 380px; }
+  .play-games-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
+  .play-memory { grid-column: 1 / -1; width: calc(50% - 8px); justify-self: center; }
   .site-footer { padding-right: 25px; padding-left: 25px; }
 }
 
@@ -23,44 +21,54 @@
   .brand { font-size: 16px; }
   .brand-mark { width: 27px; height: 27px; font-size: 19px; }
   .header-cta { padding: 9px 11px; font-size: 9px; }
-  .main-nav { order: 3; width: 100%; justify-content: center; gap: clamp(13px, 5vw, 26px); padding-top: 5px; font-size: 10px; }
+  .main-nav { order: 3; width: 100%; justify-content: center; flex-wrap: wrap; gap: 8px 14px; padding-top: 5px; font-size: 10px; }
   .hero { min-height: auto; padding: 39px 21px 28px; grid-template-columns: 1fr; gap: 25px; }
   .hero-copy { padding: 0; }
   .hero-wordmark { font-size: clamp(68px, 19vw, 91px); letter-spacing: -6px; }
   .hero h1 { margin-top: 13px; font-size: clamp(27px, 7vw, 35px); }
   .hero-description { max-width: 460px; font-size: 11px; }
   .hero-adventure { min-height: 335px; margin: 0 3px; }
-  .mystery-box { transform: scale(.83); }
-  .mystery-box:hover { transform: scale(.83) translateY(-7px) rotate(-2deg); }
+  .calm-orb { width: 114px; height: 114px; }
   .label-top { top: 28px; }
   .label-bottom { bottom: 23px; }
-  .surprise-result:not(:empty), .mystery-result:not(:empty) { padding: 19px 20px 4px; grid-template-columns: 1fr; }
+  .surprise-result:not(:empty) { padding: 19px 20px 4px; grid-template-columns: 1fr; }
   .result-heading { grid-column: 1; }
-  .surprise-result .discovery-card, .mystery-result .discovery-card { grid-column: 1; }
+  .surprise-result .discovery-card { grid-column: 1; }
   .result-again { grid-column: 1; }
-  .home-highlights { padding: 17px 20px 49px; grid-template-columns: 1fr; gap: 11px; }
-  .daily-card, .challenge-card { padding: 18px; }
-  .doors-section { padding: 51px 0 55px; }
-  .doors-inner { padding: 0 20px; }
+  .choice-section, .daily-feature-section, .unwind-section, .create-section { padding: 51px 0 55px; }
+  .choice-inner, .daily-feature-inner, .unwind-inner, .create-inner { padding: 0 20px; }
+  .break-choice { min-height: 165px; padding: 18px; }
+  .category-section { padding: 51px 0 55px; }
+  .category-inner { padding: 0 20px; }
   .section-heading { align-items: flex-start; flex-direction: column; gap: 9px; }
   .section-heading h2 { font-size: 27px; }
-  .doors-grid { grid-template-columns: repeat(2,minmax(0,1fr)); gap: 21px 10px; }
-  .door-picture { height: 193px; padding: 7px 7px 0; }
-  .door-title { font-size: 8px; }
-  .door-subtitle { font-size: 7px; }
-  .discovery-door:nth-child(4) { max-width: none; }
-  .discovery-door:nth-child(5) { width: 72%; max-width: 200px; grid-column: 1 / -1; justify-self: center; }
-  .door-reveal-panel { margin-top: 25px; padding: 17px; }
-  .door-reveal-heading { align-items: flex-start; flex-direction: column; }
-  .door-reveal-heading h3 { font-size: 19px; }
-  .games-section, .shelf-section { padding: 51px 0 55px; }
+  .category-grid { gap: 10px; }
+  .category-choice { min-height: 155px; padding: 15px; }
+  .category-title { font-size: 8px; }
+  .category-subtitle { font-size: 8px; }
+  .daily-features-grid { grid-template-columns: 1fr; gap: 12px; }
+  .daily-card, .daily-challenge-card { padding: 18px; }
+  .category-reveal-panel { margin-top: 25px; padding: 17px; }
+  .category-reveal-heading { align-items: flex-start; flex-direction: column; }
+  .category-reveal-heading h3 { font-size: 19px; }
+  .shelf-section { padding: 51px 0 55px; }
+  .play-section { padding: 51px 0 55px; }
+  .mind-play-section { padding: 51px 0 55px; }
   .curiosity-section, .rather-section, .question-day-section { padding: 51px 0 55px; }
-  .games-inner, .shelf-inner, .favorites-inner { padding: 0 20px; }
+  .shelf-inner, .favorites-inner { padding: 0 20px; }
+  .play-inner { padding: 0 20px; }
+  .mind-play-inner { padding: 0 20px; }
   .curiosity-inner, .rather-inner, .question-day-inner { padding: 0 20px; }
-  .games-grid { grid-template-columns: 1fr; gap: 12px; }
-  .game-card { min-height: 0; padding: 19px; }
-  .game-hidden { grid-column: auto; }
-  .scene-stage { max-width: none; }
+  .unwind-grid { grid-template-columns: 1fr; gap: 12px; }
+  .calm-card { padding: 19px; }
+  #doodle-canvas { height: 260px; }
+  .play-games-grid { grid-template-columns: 1fr; gap: 12px; }
+  .mind-games-grid { grid-template-columns: 1fr; gap: 12px; }
+  .mind-game-card { padding: 18px; }
+  .play-memory { grid-column: auto; width: auto; }
+  .play-game-card { padding: 19px; }
+  .ttt-board { max-width: 260px; }
+  .memory-board { max-width: 360px; }
   .ask-layout { grid-template-columns: 1fr; }
   .ask-panel, .ask-answer-card, .saved-ask-card { padding: 18px; }
   .rather-card { padding: 19px; }
@@ -84,8 +92,50 @@
   .hero-actions { gap: 7px; }
   .button { padding: 0 13px; font-size: 10px; }
   .hero-adventure { min-height: 300px; }
-  .mystery-box { transform: scale(.74); }
-  .mystery-box:hover { transform: scale(.74) translateY(-7px) rotate(-2deg); }
-  .door-picture { height: 178px; }
-  .door-art { font-size: 49px; }
+  .break-choice { min-height: 155px; padding: 14px; }
+  .break-choice h3 { margin-top: 25px; font-size: 18px; }
+  .choice-mark { width: 32px; height: 32px; top: 13px; right: 13px; }
+  .category-card-mark { margin-bottom: 15px; }
+  .game2048-board { gap: 5px; padding: 6px; }
+  .game2048-tile { border-radius: 6px; }
+  .sudoku-actions { gap: 5px; }
+}
+
+:root { --muted: #706a78; }
+
+.main-nav, .header-cta { font-size: 12px; }
+.nav-link { min-height: 36px; display: inline-flex; align-items: center; padding: 5px 0; }
+.eyebrow { font-size: 10px; letter-spacing: 1.25px; }
+.hero-description { font-size: 15px; line-height: 1.7; }
+.hero-note { font-size: 12px; }
+.section-intro, .break-choice p, .daily-challenge-prompt, .daily-challenge-hint { font-size: 13px; }
+.button, .text-link { font-size: 12px; }
+.text-link { min-height: 36px; display: inline-flex; align-items: center; }
+.button-outline, .button-shuffle { min-height: 40px; font-size: 11px; }
+.category-title { font-size: 10px; }
+.category-subtitle { font-size: 12px; }
+.explore-shortcuts a { font-size: 11px; }
+.pill { font-size: 9px; }
+.daily-date, .shelf-note { font-size: 11px; }
+.card-category { font-size: 10px; }
+.card-description, .card-detail, .card-prompt, .card-answer, .empty-state p { font-size: 12px; }
+.favorite-button { width: 40px; height: 40px; flex-basis: 40px; font-size: 18px; }
+.card-category { max-width: calc(100% - 48px); }
+.play-game-note, .play-game-status, .mind-game-note, .mind-game-status, .calm-card-note { font-size: 12px; }
+.mark-choice, .rps-choice, .rps-scoreboard, .rps-round, .memory-stats { font-size: 11px; }
+.sudoku-actions .button { min-height: 38px; font-size: 11px; }
+.game2048-scores span { font-size: 9px; }
+.breathing-guidance { font-size: 12px; }
+.breath-length-label, #breath-length { font-size: 11px; }
+#ask-form label, #question-day-form label, #ask-input, #question-day-answer { font-size: 14px; }
+.ask-answer-card > p:not(.eyebrow), .ask-suggestion-button, .ask-related-button, .saved-ask-open, .saved-ask-remove, .saved-ask-empty { font-size: 12px; }
+.ask-related > p, .ask-storage-feedback, .question-day-feedback, .answer-history-entry strong { font-size: 11px; }
+.rather-feedback, .answer-history-entry p { font-size: 12px; }
+.site-footer p, .back-to-top { font-size: 11px; }
+
+@media (max-width: 650px) {
+  .main-nav { font-size: 11px; }
+  .header-cta { font-size: 11px; }
+  .hero-description { font-size: 14px; }
+  .button { font-size: 11px; }
 }

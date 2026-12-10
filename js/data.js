@@ -66,32 +66,17 @@ const discoveries = [
   { id: 50, title: "The last question", category: "think", kind: "question", description: "What question do you wish people asked more often?", detail: "Some questions open doors because they make space for an answer people rarely get to give.", extraLabel: "Take it with you", prompt: "What's your answer—and who would you like to ask?" }
 ];
 
-// Short multiple-choice rounds for the Guess What mini-game.
-const quizQuestions = [
-  {
-    question: "Which nearby world has a single spin that lasts longer than its year?",
-    options: ["Venus", "Mars", "Earth"],
-    answer: "Venus",
-    explanation: "Venus rotates once in about 243 Earth days and orbits the Sun in about 225."
-  },
-  {
-    question: "What is slowly moving away from Earth by a few centimetres each year?",
-    options: ["The Moon", "Mars", "The Sun"],
-    answer: "The Moon",
-    explanation: "Laser measurements show the Moon moves away from Earth by about 3.8 centimetres a year."
-  },
-  {
-    question: "Which animal's blood uses copper-based haemocyanin and appears blue when oxygenated?",
-    options: ["Octopus", "Robin", "Rabbit"],
-    answer: "Octopus",
-    explanation: "Octopuses carry oxygen using copper-containing haemocyanin rather than iron-rich haemoglobin."
-  },
-  {
-    question: "Which has an older fossil history: sharks or the first forests?",
-    options: ["Sharks", "The first forests", "They appeared at the same time"],
-    answer: "Sharks",
-    explanation: "Shark-like animals appear in the fossil record more than 400 million years ago; the first forests came later."
-  }
+// Zeroes are the empty cells in this fixed Sudoku puzzle.
+const sudokuPuzzle = [
+  [5, 3, 0, 0, 7, 0, 0, 0, 0],
+  [6, 0, 0, 1, 9, 5, 0, 0, 0],
+  [0, 9, 8, 0, 0, 0, 0, 6, 0],
+  [8, 0, 0, 0, 6, 0, 0, 0, 3],
+  [4, 0, 0, 8, 0, 3, 0, 0, 1],
+  [7, 0, 0, 0, 2, 0, 0, 0, 6],
+  [0, 6, 0, 0, 0, 0, 2, 8, 0],
+  [0, 0, 0, 4, 1, 9, 0, 0, 5],
+  [0, 0, 0, 0, 8, 0, 0, 7, 9]
 ];
 
 // Ask Oddly matches these questions using simple keywords.
